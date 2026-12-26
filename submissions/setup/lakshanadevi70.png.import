@@ -1,0 +1,24 @@
+# First Shift — Campus After Dark
+
+## Contributor Details
+
+- **GitHub Username:** lakshanadevi70
+- **Operating System:** Windows
+- **Godot Version:** 4.8 Standard
+
+## Setup Completed
+
+- Installed Godot Engine 4.8 Standard.
+- Cloned the Campus After Dark repository.
+- Imported the project into Godot Project Manager.
+- Successfully opened the game project.
+- Ran the game using F5.
+- Verified that the Keeper appears in the pink-lit Arcade Alley.
+
+## Gameplay Screenshot
+
+![Campus After Dark - Keeper in Arcade Alley](lakshanadevi70.png)
+
+## Result
+
+Successfully completed the initial Godot setup and launched Campus After Dark. The Keeper is visible in the pink-lit Arcade Alley.
