@@ -24,7 +24,7 @@
 
 
 ### After — Updated Position (400, 200)
-<img width="1920" height="1080" alt="Screenshot (172)" src="https://github.com/user-attachments/assets/952d2477-8d25-4e1d-9a74-6c9890d8cfd9" />
+<img width="1920" height="1080" alt="Screenshot (174)" src="https://github.com/user-attachments/assets/58fd36be-7649-4ac0-920a-deee1a78767d" />
 
 
 ## 4. Observation
